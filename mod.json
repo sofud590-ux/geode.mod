@@ -1,0 +1,26 @@
+{
+	"geode": "3.0.0",
+	"gd": {
+		"win": "2.206",
+		"android": "2.206"
+	},
+	"version": "v1.0.0",
+	"id": "mtganomc.ai-auto-deco",
+	"name": "AI Auto Deco",
+	"developer": "mtganomc",
+	"description": "Use Gemini AI to automatically decorate selected layout blocks in the Level Editor.",
+	"settings": {
+		"gemini-api-key": {
+			"name": "Gemini API Key",
+			"description": "Paste your Gemini API Key here.",
+			"type": "string",
+			"default": "YOUR_API_KEY"
+		},
+		"deco-style": {
+			"name": "Decoration Style",
+			"description": "Example: Modern, Glow, Cyber, Minimalist.",
+			"type": "string",
+			"default": "Glow"
+		}
+	}
+}
